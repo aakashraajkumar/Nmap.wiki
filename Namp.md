@@ -19,3 +19,32 @@ Types of Firewalls:
 ![nmap2](https://github.com/aakashraajkumar/Nmap/assets/73184652/85660261-64c3-4117-945c-55755db58e81)
 
 Here report shows that all the ports of this Ip is closed. This is due to firewall blocked the packets and the host is protected by firewall.
+
+### Use the NMAP command to scan a network and determine which devices are running?
+
+![nmp3](https://github.com/aakashraajkumar/Nmap/assets/73184652/066010f5-ed4e-4e9a-a839-597d055f61ed)
+
+Here the -sn command is nothing but a ping request.
+
+### What is horizontal scanning?
+
+![hnmap](https://github.com/aakashraajkumar/Nmap/assets/73184652/48ebc1b2-c08c-4c0e-9414-1b3e8fe7a796)
+
+Nmap scans multiple ports on each target before moving on to the next target. This means that Nmap will iterate through all the specified ports for one target before moving to the next target in the list. Horizontal scanning is useful when you want to thoroughly analyze a single target's available services before moving on to the next target.
+
+### What is vertical scanning?
+
+Nmap scans a single port across multiple targets before moving on to the next port. This means that Nmap will iterate through all the specified targets for one port before moving to the next port in the list. 
+
+![vnmap](https://github.com/aakashraajkumar/Nmap/assets/73184652/da1a3a08-1a97-40b1-b310-9e4acbb219f4)
+
+### Using nmap for scanning multiple host
+
+store the target IPs in a file and use it in nmap for scanning.
+
+![targetlist](https://github.com/aakashraajkumar/Nmap/assets/73184652/711d7c4c-33db-4cab-95ba-6dc00585b3ad)
+
+### Export report of namp in XML format.
+
+flag -oX denoted the format to be stored as XML.
+
