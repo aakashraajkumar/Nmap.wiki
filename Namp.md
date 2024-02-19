@@ -48,3 +48,21 @@ store the target IPs in a file and use it in nmap for scanning.
 
 flag -oX denoted the format to be stored as XML.
 
+![xml report](https://github.com/aakashraajkumar/Nmap/assets/73184652/d3729731-7046-4ac1-92a8-ad01bbbfc9fd)
+
+### Scan for OS information of host.
+
+![nmapos](https://github.com/aakashraajkumar/Nmap/assets/73184652/c575c9d8-e157-432a-9c52-08761155d4c1)
+
+### what is ping sweeping.
+
+Ping sweeping, also known as a ping scan or ping sweep, is a technique used to discover live hosts on a network by sending ICMP echo request packets (ping) to a range of IP addresses and analyzing the responses. 
+
+![nmapps](https://github.com/aakashraajkumar/Nmap/assets/73184652/3956e246-c789-43a9-8a9c-cad8ad04eb93)
+
+
+### What is WAF?
+
+The firewall helps protect web applications by filtering and monitoring. traffic between a web application and the Internet. It typically protects web applications from attacks such as file inclusion and SQL injection.
+
+![nmapwaf](https://github.com/aakashraajkumar/Nmap/assets/73184652/a03346d6-af26-42d3-a425-cc63943faa9b)
